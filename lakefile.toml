@@ -1,0 +1,16 @@
+name = "test-git-submodule"
+version = "0.1.0"
+defaultTargets = ["test-git-submodule"]
+
+[[lean_lib]]
+name = "TestGitSubmodule"
+
+[[require]]
+name = "SampCert"
+git = "https://github.com/leanprover/SampCert.git"
+rev = "main"
+version = "1.0.0"
+
+[[lean_exe]]
+name = "test-git-submodule"
+root = "Main"
